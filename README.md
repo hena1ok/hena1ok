@@ -110,6 +110,7 @@ Software Engineer specializing in **full-stack web development**, **scalable bac
 
 ### Certifications
 
+- **Introduction to Cybersecurity** — Cisco Networking Academy (December 2026)
 - **Python for Everybody** — University of Michigan (Coursera)
 
 ---
