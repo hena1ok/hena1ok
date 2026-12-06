@@ -52,7 +52,7 @@ I am a software engineer based in Addis Ababa, Ethiopia, focused on building rel
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [**Online Bank Management System**](https://github.com/hena1ok/OBMS) | Role-based banking application for customers, tellers, and administrators, backed by a comprehensive automated test suite | Spring Boot, React, JUnit, Mockito, Selenium |
+| [**Online Bank Management System**](https://github.com/hena1ok/OBMS) | Role-based banking application for customers, tellers, and administrators, backed by automated unit and browser tests | Spring Boot, Spring Security, Thymeleaf, MySQL, JUnit, Selenium |
 | **Automated Student Verification System** | Secure identity verification with face recognition and liveness detection *(private repository)* | Spring Boot, React, PostgreSQL, Flask, Dlib |
 | [**PacMan Perceptron**](https://github.com/hena1ok/PacMan_Perceptron) | Self-playing Pac-Man agent driven by a single-layer perceptron that learns from game-state features | Python, Machine Learning |
 | [**Library Management System**](https://github.com/hena1ok/LibraryMangementSystem) | Team-built desktop application for cataloguing, sorting, and searching library records | C#, SQL Server |
