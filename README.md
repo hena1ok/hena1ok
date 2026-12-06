@@ -1,6 +1,6 @@
 <h1 align="center">Henok Yizelkal</h1>
 
-<p align="center"><strong>Software Engineer</strong> &nbsp;|&nbsp; Full-Stack Systems &nbsp;|&nbsp; Applied AI</p>
+<p align="center"><strong>Full-Stack Software Engineer</strong> &nbsp;|&nbsp; Web · Mobile · Backend · Data · Infrastructure</p>
 
 <p align="center">
   <a href="https://github.com/hena1ok"><img src="https://img.shields.io/badge/GitHub-hena1ok-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -13,10 +13,11 @@
 
 ### About Me
 
-Software Engineer specializing in **full-stack web development**, **scalable backend systems**, and **applied AI solutions**. I build robust, maintainable, and user-centric systems that solve real-world problems.
+Full-stack software engineer who builds and runs **production systems end to end**: web, mobile, backend, data and infrastructure. At **Lemat Technology** I build fleet-management and event-transport platforms used by Ethio Telecom, Africa CDC (CPHIA 2026) and the COP32 organisers. My work covers **multi-tenant SaaS**, **real-time GPS telemetry**, **fuel analytics**, **React Native apps** and **CI/CD** on self-hosted Linux and Kubernetes.
 
-🎓 **BSc in Software Engineering (Honors, Distinction)** — HiLCoE School of Computer Science and Technology, 2025  
+🎓 **BSc in Software Engineering (Graduated with Distinction)** — HiLCoE School of Computer Science and Technology, 2025
 📍 Addis Ababa, Ethiopia
+🗣️ English (professional) · Amharic (native)
 
 ---
 
@@ -25,73 +26,132 @@ Software Engineer specializing in **full-stack web development**, **scalable bac
 <h4 align="center">Languages</h4>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-<h4 align="center">Frameworks &amp; Tools</h4>
+<h4 align="center">Frontend</h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="MUI" />
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="React Query" />
+  <img src="https://img.shields.io/badge/MapLibre_GL-396CB2?style=for-the-badge&logo=maplibre&logoColor=white" alt="MapLibre GL" />
+</p>
+
+<h4 align="center">Mobile</h4>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+</p>
+
+<h4 align="center">Backend</h4>
+
+<p align="center">
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets" />
+</p>
+
+<h4 align="center">Data</h4>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/TimescaleDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black" alt="TimescaleDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+<h4 align="center">DevOps</h4>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes_(k3s)-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes (k3s)" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
+</p>
+
+<h4 align="center">Testing</h4>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
   <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
   <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
 </p>
 
-<h4 align="center">Databases</h4>
+<h4 align="center">Telematics &amp; AI</h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-<h4 align="center">Other</h4>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Liferay-2C5BB4?style=for-the-badge&logo=liferay&logoColor=white" alt="Liferay" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean" />
+  <img src="https://img.shields.io/badge/Traccar-1A73E8?style=for-the-badge" alt="Traccar" />
+  <img src="https://img.shields.io/badge/Teltonika_%26_Queclink-0054A6?style=for-the-badge" alt="Teltonika & Queclink" />
+  <img src="https://img.shields.io/badge/CAN--bus_fuel_sensors-555555?style=for-the-badge" alt="CAN-bus fuel sensors" />
+  <img src="https://img.shields.io/badge/Geofencing-00897B?style=for-the-badge" alt="Geofencing" />
+  <img src="https://img.shields.io/badge/LLM_chatbots-8E44AD?style=for-the-badge" alt="LLM chatbots" />
+  <img src="https://img.shields.io/badge/STT_%2F_TTS-6C3483?style=for-the-badge" alt="STT / TTS" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Dlib-008000?style=for-the-badge" alt="Dlib" />
 </p>
 
 ---
 
 ### Experience
 
-**Software Engineer — Guba Tech** _(Dec 2025 – Present)_
+**Software Engineer — Lemat Technology, Addis Ababa** _(Oct 2025 – Present)_
 
-- Develop and maintain a production-grade full-stack platform
-- Build responsive, accessible UI components that improve user experience
-- Implement a Docker-based microservices architecture for reliable deployment
+- Built and operate **FleetWise**, a multi-tenant fleet-management SaaS for Ethio Telecom and other clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
+- Designed the multi-organisation model (tenant memberships, organisation switcher, per-tenant modules and branding), enforced by PostgreSQL Row-Level Security
+- Built a fuel-control engine for CAN-bus sensors (calibration, refuel and drain detection) and a fuel ledger that replaced four conflicting fuel calculations
+- Built **FleetCOP**, the transport platform for COP32 and Africa CDC's CPHIA 2026: delegate shuttles, a 90-bus timetable, 25 routes, 160+ hotels, live dispatch and partner-API integration
+- Shipped React Native Driver, Manager and Delegate apps with turn-by-turn navigation, push-to-talk and in-app updates, released through signed Jenkins pipelines
+- Migrated backends from Supabase edge functions to NestJS; ran CI/CD, Docker and k3s Kubernetes deployments on self-hosted servers
 
-**Software Engineering Intern — Government Digital Systems (MinT)** _(Aug 2024 – Sep 2024)_
+**Software Engineering Intern — Guba Technology**
 
-- Built core modules using React, NestJS, and PostgreSQL
-- Developed multilingual LLM-based chatbot with STT/TTS capabilities
-- Improved deployment efficiency through backend containerization
+- Delivered and deployed full-stack applications with Next.js, NestJS and PostgreSQL
+
+**Intern — Ministry of Innovation and Technology (MinT)**
+
+- Worked on government digital platforms
 
 ---
 
-### Featured Projects
+### Selected Projects
+
+#### Professional
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
+| **AATB Intelligent Transport System** | Platform design and build for a planned Addis Ababa public-transport PPP covering about 11,000 minibuses and taxis, including fare collection and a control room | — |
+| **FireFleet** | Fleet application for the Addis Ababa fire service, with Android builds | — |
+| **Queue Management System** | Multi-tenant queues, a hash-chained audit trail and a full admin-portal redesign | .NET 8, React, MUI |
+| **CCRDA Website** | Organisation site with an admin back office, migrated from WordPress and self-hosted | Next.js, Node.js, PM2 |
+
+#### Academic &amp; Personal
+
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| **Student Verification &amp; Exam Attendance** | Face-recognition attendance system _(private repository)_ | Spring Boot, React, PostgreSQL, OpenCV, Dlib |
+| **Exhibition &amp; Intern Management System** | Screen management, multilingual i18n and an LLM chatbot with speech-to-text and text-to-speech | React, NestJS, Python |
 | [**Online Bank Management System**](https://github.com/hena1ok/OBMS) | Role-based banking app for customers, tellers, and admins, with automated unit and browser tests | Spring Boot, Spring Security, Thymeleaf, MySQL, JUnit, Selenium |
-| **Student Verification System** | Secure identity verification with face recognition and liveness detection _(private repository)_ | Spring Boot, React, PostgreSQL, Flask, Dlib |
-| [**PacMan Perceptron AI**](https://github.com/hena1ok/PacMan_Perceptron) | Self-playing Pac-Man agent driven by a single-layer perceptron | Python, NumPy, Pygame |
+| [**PacMan Perceptron**](https://github.com/hena1ok/PacMan_Perceptron) | Pac-Man agent driven by a perceptron model | Python, NumPy, Pygame |
 | [**Food and Beverage Delivery System**](https://github.com/hena1ok/FBDS) | Desktop app for restaurant menus, orders, payments, and receipts | C#, Windows Forms, Entity Framework, SQL Server |
 | [**Library Management System**](https://github.com/hena1ok/LibraryMangementSystem) | Team-built desktop app for managing, searching, and sorting library records | C#, Entity Framework, SQL Server |
 | [**Cinema Booking System**](https://github.com/hena1ok/Cinema-Booking-System) | Web app for movie schedules and seat booking, with user and admin areas | PHP, JavaScript, MySQL |
@@ -117,9 +177,9 @@ Software Engineer specializing in **full-stack web development**, **scalable bac
 
 ### Let's Connect
 
-I'm actively seeking opportunities to contribute to **high-impact software teams**, research-driven environments, and innovative technology initiatives.
+I'm open to collaboration and to opportunities with **high-impact software teams**, research-driven environments, and innovative technology initiatives.
 
 <p align="center">
-  <a href="mailto:henyize@outlook.com"><img src="https://img.shields.io/badge/Email_Me-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/henok-yizelkal-49053a3a4"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:henyize@outlook.com"><img src="https://img.shields.io/badge/Email_Me-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/henok-yizelkal-49053a3a4"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
