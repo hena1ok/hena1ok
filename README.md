@@ -13,7 +13,7 @@
 
 ### About Me
 
-Full-stack software engineer who builds and runs **production systems end to end**: web, mobile, backend, data and infrastructure. At **Lemat Technology** I build fleet-management and event-transport platforms used by Ethio Telecom, Africa CDC (CPHIA 2026) and the COP32 organisers. My work covers **multi-tenant SaaS**, **real-time GPS telemetry**, **fuel analytics**, **React Native apps** and **CI/CD** on self-hosted Linux and Kubernetes.
+Full-stack software engineer who builds and runs **production systems end to end**: web, mobile, backend, data and infrastructure. At **Lemat Technology** I build fleet-management and event-transport platforms used by enterprise fleets and large international conferences. My work covers **multi-tenant SaaS**, **real-time GPS telemetry**, **fuel analytics**, **React Native apps** and **CI/CD** on self-hosted Linux and Kubernetes.
 
 🎓 **BSc in Software Engineering (Graduated with Distinction)** — HiLCoE School of Computer Science and Technology, 2025
 📍 Addis Ababa, Ethiopia
@@ -116,10 +116,10 @@ Full-stack software engineer who builds and runs **production systems end to end
 
 **Software Engineer — Lemat Technology, Addis Ababa** _(Oct 2025 – Present)_
 
-- Built and operate **FleetWise**, a multi-tenant fleet-management SaaS for Ethio Telecom and other clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
+- Built and operate **FleetWise**, a multi-tenant fleet-management SaaS for enterprise clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
 - Designed the multi-organisation model (tenant memberships, organisation switcher, per-tenant modules and branding), enforced by PostgreSQL Row-Level Security
 - Built a fuel-control engine for CAN-bus sensors (calibration, refuel and drain detection) and a fuel ledger that replaced four conflicting fuel calculations
-- Built **FleetCOP**, the transport platform for COP32 and Africa CDC's CPHIA 2026: delegate shuttles, a 90-bus timetable, 25 routes, 160+ hotels, live dispatch and partner-API integration
+- Built an event-transport platform for large international conferences: delegate shuttles, a 90-bus timetable, 25 routes, 160+ hotels, live dispatch and partner-API integration
 - Shipped React Native Driver, Manager and Delegate apps with turn-by-turn navigation, push-to-talk and in-app updates, released through signed Jenkins pipelines
 - Migrated backends from Supabase edge functions to NestJS; ran CI/CD, Docker and k3s Kubernetes deployments on self-hosted servers
 
@@ -139,10 +139,10 @@ Full-stack software engineer who builds and runs **production systems end to end
 
 | Project | Description | Tech Stack |
 | --- | --- | --- |
-| **AATB Intelligent Transport System** | Platform design and build for a planned Addis Ababa public-transport PPP covering about 11,000 minibuses and taxis, including fare collection and a control room | — |
-| **FireFleet** | Fleet application for the Addis Ababa fire service, with Android builds | — |
+| **Intelligent Transport System** | Platform design and build for a large urban public-transport programme, including fare collection and a control room | — |
+| **Emergency-Services Fleet App** | Fleet application for a city fire service, with Android builds | — |
 | **Queue Management System** | Multi-tenant queues, a hash-chained audit trail and a full admin-portal redesign | .NET 8, React, MUI |
-| **CCRDA Website** | Organisation site with an admin back office, migrated from WordPress and self-hosted | Next.js, Node.js, PM2 |
+| **Organisation Website** | Non-profit organisation site with an admin back office, migrated from WordPress and self-hosted | Next.js, Node.js, PM2 |
 
 #### Academic &amp; Personal
 
