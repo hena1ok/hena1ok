@@ -3,6 +3,7 @@
 <p align="center"><strong>Full-Stack Software Engineer</strong> &nbsp;|&nbsp; Web · Mobile · Backend · Data · Infrastructure</p>
 
 <p align="center">
+  <a href="https://hena1ok.github.io"><img src="https://img.shields.io/badge/Portfolio-hena1ok.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/hena1ok"><img src="https://img.shields.io/badge/GitHub-hena1ok-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:henyize@outlook.com"><img src="https://img.shields.io/badge/Email-henyize%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/henok-yizelkal-49053a3a4"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -13,8 +14,9 @@
 
 ### About Me
 
-Full-stack software engineer who builds and runs **production systems end to end**: web, mobile, backend, data and infrastructure. At **Lemat Technology** I build fleet-management and event-transport platforms used by enterprise fleets and large international conferences. My work covers **multi-tenant SaaS**, **real-time GPS telemetry**, **fuel analytics**, **React Native apps** and **CI/CD** on self-hosted Linux and Kubernetes.
+Full-stack software engineer who builds and runs **production systems end to end**: web, mobile, backend, data and infrastructure. Most recently at **Lemat Technology**, I built fleet-management and event-transport platforms used by enterprise fleets and large international conferences. My work covers **multi-tenant SaaS**, **real-time GPS telemetry**, **fuel analytics**, **React Native apps** and **CI/CD** on self-hosted Linux and Kubernetes.
 
+🌐 **Portfolio and case studies:** [hena1ok.github.io](https://hena1ok.github.io)  
 🎓 **BSc in Software Engineering (Graduated with Distinction)** — HiLCoE School of Computer Science and Technology, 2025
 📍 Addis Ababa, Ethiopia
 🗣️ English (professional) · Amharic (native)
@@ -114,14 +116,14 @@ Full-stack software engineer who builds and runs **production systems end to end
 
 ### Experience
 
-**Software Engineer — Lemat Technology, Addis Ababa** _(Oct 2025 – Present)_
+**Software Engineer — Lemat Technology, Addis Ababa** _(Oct 2025 – Dec 2026)_
 
-- Built and operate **FleetWise**, a multi-tenant fleet-management SaaS for enterprise clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
+- Built and operated **FleetWise**, a multi-tenant fleet-management SaaS for enterprise clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
 - Designed the multi-organisation model (tenant memberships, organisation switcher, per-tenant modules and branding), enforced by PostgreSQL Row-Level Security
 - Built a fuel-control engine for CAN-bus sensors (calibration, refuel and drain detection) and a fuel ledger that replaced four conflicting fuel calculations
 - Built an event-transport platform for large international conferences: delegate shuttles, a 90-bus timetable, 25 routes, 160+ hotels, live dispatch and partner-API integration
 - Shipped React Native Driver, Manager and Delegate apps with turn-by-turn navigation, push-to-talk and in-app updates, released through signed Jenkins pipelines
-- Migrated backends from Supabase edge functions to NestJS; ran CI/CD, Docker and k3s Kubernetes deployments on self-hosted servers
+- Migrated backends from Supabase edge functions to NestJS; managed CI/CD, Docker and k3s Kubernetes deployments on self-hosted servers
 
 **Software Engineering Intern — Guba Technology**
 
@@ -134,6 +136,8 @@ Full-stack software engineer who builds and runs **production systems end to end
 ---
 
 ### Selected Projects
+
+Architecture write-ups for three production systems are on my portfolio: [Fleet Management Platform](https://hena1ok.github.io/projects/fleet.html) · [Multi-Tenant Contact Center](https://hena1ok.github.io/projects/ccaas.html) · [Offline-First Queue Management](https://hena1ok.github.io/projects/qms.html)
 
 #### Professional
 
@@ -177,9 +181,10 @@ Full-stack software engineer who builds and runs **production systems end to end
 
 ### Let's Connect
 
-I'm open to collaboration and to opportunities with **high-impact software teams**, research-driven environments, and innovative technology initiatives.
+I'm open to full-time and contract software engineering roles, in Addis Ababa or remote. The quickest overview of my work is the [portfolio](https://hena1ok.github.io).
 
 <p align="center">
+  <a href="https://hena1ok.github.io"><img src="https://img.shields.io/badge/View_Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View portfolio" /></a>
   <a href="mailto:henyize@outlook.com"><img src="https://img.shields.io/badge/Email_Me-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email me" /></a>
   <a href="https://www.linkedin.com/in/henok-yizelkal-49053a3a4"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
