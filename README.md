@@ -118,7 +118,7 @@ Full-stack software engineer who builds and runs **production systems end to end
 
 **Software Engineer — Lemat Technology, Addis Ababa** _(Oct 2025 – Dec 2026)_
 
-- Built and operated **the fleet platform**, a multi-tenant fleet-management SaaS for enterprise clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
+- Built and operated a **multi-tenant fleet-management SaaS** for enterprise clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
 - Designed the multi-organisation model (tenant memberships, organisation switcher, per-tenant modules and branding), enforced by PostgreSQL Row-Level Security
 - Built a fuel-control engine for CAN-bus sensors (calibration, refuel and drain detection) and a fuel ledger that replaced four conflicting fuel calculations
 - Built an event-transport platform for large international conferences: delegate shuttles, a 90-bus timetable, 25 routes, 160+ hotels, live dispatch and partner-API integration
