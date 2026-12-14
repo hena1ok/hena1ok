@@ -6,7 +6,7 @@
   <a href="https://hena1ok.github.io"><img src="https://img.shields.io/badge/Portfolio-hena1ok.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/hena1ok"><img src="https://img.shields.io/badge/GitHub-hena1ok-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:henyize@outlook.com"><img src="https://img.shields.io/badge/Email-henyize%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/henok-yizelkal-49053a3a4"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/henok-yizelkal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://wakatime.com/@Hena"><img src="https://img.shields.io/badge/WakaTime-Hena-000000?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime" /></a>
 </p>
 
@@ -17,8 +17,8 @@
 Full-stack software engineer who builds and runs **production systems end to end**: web, mobile, backend, data and infrastructure. Most recently at **Lemat Technology**, I built fleet-management and event-transport platforms used by enterprise fleets and large international conferences. My work covers **multi-tenant SaaS**, **real-time GPS telemetry**, **fuel analytics**, **React Native apps** and **CI/CD** on self-hosted Linux and Kubernetes.
 
 🌐 **Portfolio and case studies:** [hena1ok.github.io](https://hena1ok.github.io)  
-🎓 **BSc in Software Engineering (Graduated with Distinction)** — HiLCoE School of Computer Science and Technology, 2025
-📍 Addis Ababa, Ethiopia
+🎓 **BSc in Software Engineering (Graduated with Distinction)** — HiLCoE School of Computer Science and Technology, 2025  
+📍 Addis Ababa, Ethiopia  
 🗣️ English (professional) · Amharic (native)
 
 ---
@@ -116,7 +116,7 @@ Full-stack software engineer who builds and runs **production systems end to end
 
 ### Experience
 
-**Software Engineer — Lemat Technology, Addis Ababa** _(Oct 2025 – Dec 2026)_
+**Software Engineer (part-time) — [Lemat Technology](https://lemattech.com/), Addis Ababa** _(Oct 2025 – Dec 2026)_
 
 - Built and operated a **multi-tenant fleet-management SaaS** for enterprise clients: live GPS tracking, trips, fuel, maintenance, driver scoring and approval workflows
 - Designed the multi-organisation model (tenant memberships, organisation switcher, per-tenant modules and branding), enforced by PostgreSQL Row-Level Security
@@ -125,13 +125,17 @@ Full-stack software engineer who builds and runs **production systems end to end
 - Shipped React Native Driver, Manager and Delegate apps with turn-by-turn navigation, push-to-talk and in-app updates, released through signed Jenkins pipelines
 - Migrated backends from Supabase edge functions to NestJS; managed CI/CD, Docker and k3s Kubernetes deployments on self-hosted servers
 
-**Software Engineering Intern — Guba Technology**
+**Junior Software Developer — Guba Technology, Addis Ababa** _(Dec 2025 – Dec 2026, intern until Feb 2026)_
 
-- Delivered and deployed full-stack applications with Next.js, NestJS and PostgreSQL
+- Developed and maintained a production full-stack web platform for a non-profit organisation with Next.js, NestJS and PostgreSQL, supporting 10+ organisational workflows; migrated it from WordPress
+- Built 20+ responsive UI components
+- Containerised services with Docker for consistent deployments
 
-**Intern — Ministry of Innovation and Technology (MinT)**
+**Software Engineering Intern — Ministry of Innovation and Technology (MinT), Addis Ababa** _(Aug 2024 – Sep 2024)_
 
-- Worked on government digital platforms
+- Developed 8+ core modules for a government exhibition and intern-management system (React, NestJS, PostgreSQL)
+- Built a Python LLM chatbot in 7 languages with speech input and output
+- Containerised backend and AI services with Docker
 
 ---
 
@@ -155,9 +159,10 @@ Architecture write-ups for three production systems are on my portfolio: [Fleet 
 | **Student Verification &amp; Exam Attendance** | Face-recognition attendance system _(private repository)_ | Spring Boot, React, PostgreSQL, OpenCV, Dlib |
 | **Exhibition &amp; Intern Management System** | Screen management, multilingual i18n and an LLM chatbot with speech-to-text and text-to-speech | React, NestJS, Python |
 | [**Online Bank Management System**](https://github.com/hena1ok/OBMS) | Role-based banking app for customers, tellers, and admins, with automated unit and browser tests | Spring Boot, Spring Security, Thymeleaf, MySQL, JUnit, Selenium |
+| [**Self-Learning Maze Agent**](https://hena1ok.github.io/projects/perceptron.html) | Neural network of 1 to 3 layers that learns to clear a maze in the browser with Q-learning; live demo with 5 playable levels | JavaScript |
 | [**PacMan Perceptron**](https://github.com/hena1ok/PacMan_Perceptron) | Pac-Man agent driven by a perceptron model | Python, NumPy, Pygame |
 | [**Food and Beverage Delivery System**](https://github.com/hena1ok/FBDS) | Desktop app for restaurant menus, orders, payments, and receipts | C#, Windows Forms, Entity Framework, SQL Server |
-| [**Library Management System**](https://github.com/hena1ok/LibraryMangementSystem) | Team-built desktop app for managing, searching, and sorting library records | C#, Entity Framework, SQL Server |
+| [**Library Management System**](https://github.com/hena1ok/LibraryManagementSystem) | Team-built desktop app for managing, searching, and sorting library records | C#, Entity Framework, SQL Server |
 | [**Cinema Booking System**](https://github.com/hena1ok/Cinema-Booking-System) | Web app for movie schedules and seat booking, with user and admin areas | PHP, JavaScript, MySQL |
 
 ---
@@ -174,8 +179,8 @@ Architecture write-ups for three production systems are on my portfolio: [Fleet 
 
 ### Certifications
 
-- **Introduction to Cybersecurity** — Cisco Networking Academy (December 2026)
-- **Python for Everybody** — University of Michigan (Coursera)
+- **Introduction to Cybersecurity** — Cisco, December 2026 · [Verify on Credly](https://www.credly.com/badges/63411217-ee71-4189-9e02-e777646fbdeb)
+- **Programming for Everybody (Getting Started with Python)** — University of Michigan on Coursera, February 2025 · [Verify on Coursera](https://www.coursera.org/account/accomplishments/verify/NLGQSPWYUZSQ)
 
 ---
 
@@ -186,5 +191,5 @@ I'm open to full-time and contract software engineering roles, in Addis Ababa or
 <p align="center">
   <a href="https://hena1ok.github.io"><img src="https://img.shields.io/badge/View_Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View portfolio" /></a>
   <a href="mailto:henyize@outlook.com"><img src="https://img.shields.io/badge/Email_Me-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email me" /></a>
-  <a href="https://www.linkedin.com/in/henok-yizelkal-49053a3a4"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/henok-yizelkal"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
