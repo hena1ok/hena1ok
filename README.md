@@ -160,12 +160,12 @@ Five of these have clickable product demos that run in the browser on sample dat
 | --- | --- | --- |
 | **Student Verification &amp; Exam Attendance** | Face-recognition attendance system _(private repository)_ · [Live demo](https://hena1ok.github.io/projects/demos/student-verification/) | Spring Boot, React, PostgreSQL, OpenCV, Dlib |
 | **Exhibition &amp; Intern Management System** | Screen management, multilingual i18n and an LLM chatbot with speech-to-text and text-to-speech | React, NestJS, Python |
-| [**Online Bank Management System**](https://github.com/hena1ok/OBMS) | Role-based banking app for customers, tellers, and admins, with automated unit and browser tests · [Live demo](https://hena1ok.github.io/projects/demos/bank/) | Spring Boot, Spring Security, Thymeleaf, MySQL, JUnit, Selenium |
+| **Online Bank Management System** | Role-based banking app for customers, tellers, and admins, with automated unit and browser tests · [Live demo](https://hena1ok.github.io/projects/demos/bank/) | Spring Boot, Spring Security, Thymeleaf, MySQL, JUnit, Selenium |
 | [**Self-Learning Maze Agent**](https://hena1ok.github.io/projects/perceptron.html) | Neural network of 1 to 3 layers that learns to clear a maze in the browser with Q-learning; live demo with 5 playable levels | JavaScript |
 | [**PacMan Perceptron**](https://github.com/hena1ok/PacMan_Perceptron) | Pac-Man agent driven by a perceptron model | Python, NumPy, Pygame |
 | [**Food and Beverage Delivery System**](https://github.com/hena1ok/FBDS) | Desktop point-of-sale app with menu, cart, and admin screens for restaurants, food items and users · [Live demo](https://hena1ok.github.io/projects/demos/food-delivery/) | C#, Windows Forms, Entity Framework, SQL Server |
 | [**Library Management System**](https://github.com/hena1ok/LibraryManagementSystem) | Team-built desktop app for managing, searching, and sorting library records · [Live demo](https://hena1ok.github.io/projects/demos/library/) | C#, Entity Framework, SQL Server |
-| [**Cinema Booking System**](https://github.com/hena1ok/Cinema-Booking-System) | Web app for movie schedules and seat booking, with user and admin areas · [Live demo](https://hena1ok.github.io/projects/demos/cinema/) | PHP, JavaScript, MySQL |
+| **Cinema Booking System** | Web app for movie schedules and seat booking, with user and admin areas · [Live demo](https://hena1ok.github.io/projects/demos/cinema/) | PHP, JavaScript, MySQL |
 
 ---
 
